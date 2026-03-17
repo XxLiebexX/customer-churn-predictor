@@ -1,0 +1,9 @@
+BE>>
+
+cd C:\Users\liebe\Desktop\customer-churn\backend
+uvicorn main:app --reload --port 8000
+
+FE>>
+
+cd C:\Users\liebe\Desktop\customer-churn\frontend
+npm run dev
